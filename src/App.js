@@ -42,3 +42,7 @@ function App() {
 }
 
 export default App;
+//npx create-react-app program10
+//cd program10
+//npm install react-router-dom axios cors
+//npm start
